@@ -252,7 +252,6 @@
   .domain-migration-label { @apply mb-1 block text-xs font-bold uppercase tracking-wide text-slate-500; }
   .domain-migration-url { @apply block break-all text-sm font-semibold text-slate-900; }
   .domain-migration-section { @apply space-y-1; }
-  .domain-migration-section h3 { @apply text-base font-bold text-slate-900; }
   .domain-migration-section p { @apply text-sm leading-relaxed text-slate-700; }
   .domain-migration-pending { @apply space-y-2 rounded-lg border-2 border-black bg-danger-50 p-4; }
   .domain-migration-pending h3 { @apply flex items-center gap-2 text-base font-bold text-danger-600; }

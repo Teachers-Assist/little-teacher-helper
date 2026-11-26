@@ -34,22 +34,21 @@ export const messages = {
   },
 
   domainMigration: {
-    title: 'The site address is changing. Restore your teacher account.',
+    title: 'The website is changing. Please transfer your teacher data.',
     date: 'Starting December 1, the service will move from the old address to the new one:',
     oldUrlLabel: 'Current address',
     newUrlLabel: 'New address',
-    cloudDataTitle: 'Synced cloud data will remain available',
-    cloudData:
-      'Classes, student lists, tasks, and records already synced to the cloud will remain available. Your teacher identity is stored in this browser and will not move automatically to the new domain. Select “Transfer” to open the new site, restore your teacher identity, and create its local browser data.',
-    pendingTitle: 'Sync student tablet data first',
+    notification:
+      'Because there is no login system, your teacher identity will not automatically carry over to the new domain. Select “Transfer” to open the new website and let the system recreate your teacher identity on the new domain.',
+    pendingTitle: 'Please make sure all data on student tablets has synced',
     pendingData:
-      'Records that have not synced to the cloud exist only on the student tablets under the old domain. The new site cannot read them after the switch. Please connect each tablet and confirm its pending count is zero as soon as possible.',
+      'Records that have not synced to the cloud exist only on student tablets under the old domain. After the domain changes, the new website cannot access these records. Please connect each tablet as soon as possible and confirm that its pending sync count is zero.',
     keepLink:
-      'Keep your teacher restore link safe. If your classes do not appear after transfer, use the saved restore link or contact the developer.',
+      'Be sure to keep your teacher restore link safe. If you cannot see your existing classes after transferring, contact the developer and provide the restore link.',
     transfer: 'Transfer',
     close: 'Close site address notice',
     missingTeacherId:
-      'This browser has no teacher identity to add automatically. If your classes do not appear after selecting “Transfer,” use your saved teacher restore link or contact the developer.',
+      'This browser has no teacher identity that can be carried over automatically. If you cannot see your existing classes after selecting “Transfer,” contact the developer and provide your saved teacher restore link.',
   },
 
   // SEO / social sharing (referenced by layout and home metadata; share image is public/icons/ig_1080.png)

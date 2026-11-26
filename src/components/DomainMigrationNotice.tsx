@@ -140,8 +140,7 @@ export function DomainMigrationNotice() {
           </div>
 
           <section className="domain-migration-section">
-            <h3>{messages.domainMigration.cloudDataTitle}</h3>
-            <p>{messages.domainMigration.cloudData}</p>
+            <p>{messages.domainMigration.notification}</p>
           </section>
 
           <section className="domain-migration-pending">
