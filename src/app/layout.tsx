@@ -7,6 +7,7 @@ import { getMessages } from '@/messages';
 import { MessagesProvider } from '@/i18n/MessagesProvider';
 import { getSiteUrl } from '@/lib/site';
 import { ServiceWorkerRegistration } from '@/components/ServiceWorkerRegistration';
+import { DomainMigrationNotice } from '@/components/DomainMigrationNotice';
 
 // Self-hosted via next/font (no runtime Google Fonts request). Exposes the
 // `--font-noto-sans` CSS variable consumed by the Tailwind `--font-sans` token.
@@ -99,6 +100,7 @@ export default async function RootLayout({
         <ServiceWorkerRegistration />
         <MessagesProvider locale={locale}>
           <ToastProvider>
+            <DomainMigrationNotice />
             <main className="flex min-h-screen flex-col">{children}</main>
           </ToastProvider>
         </MessagesProvider>

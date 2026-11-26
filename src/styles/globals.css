@@ -224,6 +224,42 @@
   .loading-icon {
     @apply inline-flex items-center justify-center rounded-xl bg-accent-200 animate-pulse;
   }
+
+  /* ── 網域轉移通知（全站彈窗） ───────────────────────────────────────── */
+
+  .domain-migration-backdrop {
+    @apply fixed inset-0 flex items-center justify-center bg-black/65 p-4;
+    z-index: 100;
+  }
+  .domain-migration-dialog {
+    @apply relative w-full max-w-2xl overflow-y-auto rounded-xl border-4 border-black bg-white;
+    max-height: calc(100dvh - 2rem);
+    box-shadow: 8px 8px 0 #000;
+  }
+  .domain-migration-heading {
+    @apply flex items-center gap-3 border-b-2 border-black bg-danger-500 px-5 py-5 pr-16 text-white sm:px-7;
+  }
+  .domain-migration-heading h2 { @apply text-xl font-bold leading-tight sm:text-2xl; }
+  .domain-migration-close {
+    @apply absolute right-3 top-3 z-10 flex h-11 w-11 items-center justify-center rounded-lg border-2 border-black bg-white text-slate-900 transition-colors hover:bg-danger-50;
+    box-shadow: 3px 3px 0 #000;
+  }
+  .domain-migration-close:hover { transform: translate(1px, 1px); box-shadow: 2px 2px 0 #000; }
+  .domain-migration-content { @apply space-y-4 p-5 sm:space-y-5 sm:p-7; }
+  .domain-migration-date { @apply text-lg font-bold leading-snug text-slate-900; }
+  .domain-migration-addresses { @apply grid gap-3 sm:grid-cols-2; }
+  .domain-migration-addresses > div { @apply min-w-0 rounded-lg border-2 border-black bg-slate-50 p-3; }
+  .domain-migration-label { @apply mb-1 block text-xs font-bold uppercase tracking-wide text-slate-500; }
+  .domain-migration-url { @apply block break-all text-sm font-semibold text-slate-900; }
+  .domain-migration-section { @apply space-y-1; }
+  .domain-migration-section h3 { @apply text-base font-bold text-slate-900; }
+  .domain-migration-section p { @apply text-sm leading-relaxed text-slate-700; }
+  .domain-migration-pending { @apply space-y-2 rounded-lg border-2 border-black bg-danger-50 p-4; }
+  .domain-migration-pending h3 { @apply flex items-center gap-2 text-base font-bold text-danger-600; }
+  .domain-migration-pending p { @apply text-sm font-medium leading-relaxed text-slate-900; }
+  .domain-migration-keep-link { @apply text-sm font-bold leading-relaxed text-slate-900; }
+  .domain-migration-missing-id { @apply rounded-lg border-2 border-black bg-accent-100 p-3 text-sm leading-relaxed text-slate-900; }
+  .domain-migration-transfer { @apply w-full sm:w-auto; }
 }
 
 /* ─── Sidebar Layout ─────────────────────────────────────────────────────── */

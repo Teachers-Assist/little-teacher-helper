@@ -31,6 +31,25 @@ export const messages = {
     description: '讓小老師幫忙收回條和登記作業繳交狀況的 PWA 應用程式',
   },
 
+  domainMigration: {
+    title: '網址即將更換，請完成老師資料還原',
+    date: '自 12/1 起，服務網址將從舊網址更換為新網址：',
+    oldUrlLabel: '目前網址',
+    newUrlLabel: '新網址',
+    cloudDataTitle: '已同步的雲端資料會保留',
+    cloudData:
+      '已同步到雲端的班級、學生名單、任務與登記資料會保留。老師的本機身份不會自動帶到新網域，請按「轉移」開啟新網址，完成老師身份還原並建立新網域的本機資料。',
+    pendingTitle: '請先同步學生平板資料',
+    pendingData:
+      '尚未同步到雲端的登記只存在原網域的學生平板。換網域後，新網址無法讀取這些資料；請盡快讓每台學生平板連線，並確認待同步筆數已歸零。',
+    keepLink:
+      '務必妥善保留老師還原連結。若轉移後沒有看到原班級，請使用已保存的還原連結，或聯絡開發者。',
+    transfer: '轉移',
+    close: '關閉網址更換通知',
+    missingTeacherId:
+      '此瀏覽器沒有可自動帶入的老師身份。若按「轉移」後沒有看到原班級，請使用已保存的老師還原連結，或聯絡開發者。',
+  },
+
   // SEO / 社群分享（layout 與首頁 metadata 引用；社群縮圖為 public/icons/ig_1080.png）
   seo: {
     // 首頁 <title> 與 og:title：品牌 + 主打訴求（含關鍵字）

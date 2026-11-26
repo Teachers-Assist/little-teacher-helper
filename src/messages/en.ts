@@ -33,6 +33,25 @@ export const messages = {
       'A PWA app that lets student helpers collect forms and record assignment submissions',
   },
 
+  domainMigration: {
+    title: 'The site address is changing. Restore your teacher account.',
+    date: 'Starting December 1, the service will move from the old address to the new one:',
+    oldUrlLabel: 'Current address',
+    newUrlLabel: 'New address',
+    cloudDataTitle: 'Synced cloud data will remain available',
+    cloudData:
+      'Classes, student lists, tasks, and records already synced to the cloud will remain available. Your teacher identity is stored in this browser and will not move automatically to the new domain. Select “Transfer” to open the new site, restore your teacher identity, and create its local browser data.',
+    pendingTitle: 'Sync student tablet data first',
+    pendingData:
+      'Records that have not synced to the cloud exist only on the student tablets under the old domain. The new site cannot read them after the switch. Please connect each tablet and confirm its pending count is zero as soon as possible.',
+    keepLink:
+      'Keep your teacher restore link safe. If your classes do not appear after transfer, use the saved restore link or contact the developer.',
+    transfer: 'Transfer',
+    close: 'Close site address notice',
+    missingTeacherId:
+      'This browser has no teacher identity to add automatically. If your classes do not appear after selecting “Transfer,” use your saved teacher restore link or contact the developer.',
+  },
+
   // SEO / social sharing (referenced by layout and home metadata; share image is public/icons/ig_1080.png)
   seo: {
     // Home <title> and og:title: brand + core value prop (keyword-rich)
